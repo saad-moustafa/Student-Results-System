@@ -1,0 +1,87 @@
+
+/* General Settings */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f6fa;
+    font-family: Arial, sans-serif;
+    color: #263248;
+}
+
+/* Main Heading */
+h1 {
+    color: #243b63;
+    font-weight: bold;
+    margin-bottom: 30px;
+}
+
+h4 {
+    color: #243b63;
+    font-weight: bold;
+}
+
+/* Cards */
+.card {
+    border: none;
+    border-radius: 15px;
+    background-color: #ffffff;
+}
+
+/* Inputs */
+.form-control {
+    border-radius: 8px;
+    padding: 11px;
+}
+
+.form-control:focus {
+    border-color: #5879ad;
+    box-shadow: 0 0 5px rgba(88, 121, 173, 0.3);
+}
+
+/* Buttons */
+.btn {
+    padding: 11px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.btn-primary {
+    background-color: #344f7b;
+    border-color: #344f7b;
+}
+
+.btn-primary:hover {
+    background-color: #243b63;
+}
+
+.btn-success {
+    background-color: #438b75;
+    border-color: #438b75;
+}
+
+.btn-success:hover {
+    background-color: #32715e;
+}
+
+/* Display Areas */
+#studentsDisplay,
+#reportDisplay {
+    line-height: 1.8;
+}
+
+.alert {
+    border-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+    h1 {
+        font-size: 23px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+}
